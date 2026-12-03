@@ -33,20 +33,40 @@ void count_down() {
     (void)acc;
 }
 
+void fibonacci_step() {
+    int f0 = 0, f1 = 1;
+    for (int i = 0; i < 10; ++i) {
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)f1;
+}
+
+void reverse_digits() {
+    int n = 12345;
+    int reversed = 0;
+    while (n > 0) {
+        reversed = reversed * 10 + (n % 10);
+        n /= 10;
+    }
+    (void)reversed;
+}
+
 extern "C" int eager_fjord();
-extern "C" void vivid_ripple();
-extern "C" void lunar_harbor();
-extern "C" void radiant_marble();
-extern "C" void calm_hollow();
+extern "C" void gentle_spruce();
+extern "C" void misty_haven();
+extern "C" void placid_kite();
 
 int main() {
     fibonacci_sum();
     xor_checksum();
     sum_pair();
     count_down();
-    vivid_ripple();
-    lunar_harbor();
-    radiant_marble();
-    calm_hollow();
+    fibonacci_step();
+    reverse_digits();
+    gentle_spruce();
+    misty_haven();
+    placid_kite();
     return eager_fjord();
 }
