@@ -53,25 +53,11 @@ void reverse_digits() {
     (void)reversed;
 }
 
-void center_digit() {
-    int n = 98765;
-    int digits = 0;
-    int temp = n;
-    while (temp > 0) { digits += 1; temp /= 10; }
-    for (int i = 1; i < digits / 2; ++i) n /= 10;
-    int center = n % 10;
-    (void)center;
-}
-
-void min_of_two() {
-    int a = 33, b = 57;
-    int m = (a < b) ? a : b;
-    (void)m;
-}
-
 extern "C" int eager_fjord();
-extern "C" void bright_prism();
-extern "C" void subtle_maple();
+extern "C" void noble_haven();
+extern "C" void still_canyon();
+extern "C" void lucid_ember();
+extern "C" void sable_thicket();
 
 int main() {
     fibonacci_sum();
@@ -80,9 +66,9 @@ int main() {
     count_down();
     fibonacci_step();
     reverse_digits();
-    center_digit();
-    min_of_two();
-    bright_prism();
-    subtle_maple();
+    noble_haven();
+    still_canyon();
+    lucid_ember();
+    sable_thicket();
     return eager_fjord();
 }
